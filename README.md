@@ -17,8 +17,9 @@ The trained scikit-learn pipeline is served through a **FastAPI** REST API and c
      1. Create a folder named "assets" in the repo and upload your image (e.g. dashboard.png)
      2. Keep the line below, or change the file name to match your image -->
 
-![Dashboard Screenshot] (assets/dashboard.png)
-
+<div align="center">
+  <img src="assets/dashboard.png" alt="NYC Airbnb Room Type Predictor Dashboard" width="900">
+</div>
 
 
 ## 🔗 Live Demo
