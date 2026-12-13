@@ -17,7 +17,7 @@ The trained scikit-learn pipeline is served through a **FastAPI** REST API and c
      1. Create a folder named "assets" in the repo and upload your image (e.g. dashboard.png)
      2. Keep the line below, or change the file name to match your image -->
 
-![Dashboard Screenshot](assets/image.png)
+![Dashboard Screenshot] (assets/dashboard.png)
 
 
 
@@ -25,7 +25,7 @@ The trained scikit-learn pipeline is served through a **FastAPI** REST API and c
 
 | Component | Link |
 |-----------|------|
-| Frontend | `ADD_YOUR_STATIC_SITE_LINK_HERE` |
+| Frontend | https://nyc-roomtype-predection-1.onrender.com |
 | API | https://nyc-airbnb-room-type-predictor.onrender.com |
 | API Docs (Swagger) | https://nyc-airbnb-room-type-predictor.onrender.com/docs |
 
